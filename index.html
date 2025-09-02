@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard de Vendas de Hardware</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./dark-mode.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="sidebar">
+        <a href="index.html" class="menu-item active">
+            <i class="fas fa-home"></i>
+            <span>Dashboard</span>
+        </a>
+        <a href="relatorio.html" class="menu-item">
+            <i class="fas fa-chart-bar"></i>
+            <span>Relatórios</span>
+        </a>
+        <a href="cliente.html" class="menu-item">
+            <i class="fas fa-users"></i>
+            <span>Clientes</span>
+        </a>
+        <a href="produtos.html" class="menu-item">
+            <i class="fas fa-box-open"></i>
+            <span>Produtos</span>
+        </a>
+        <a href="configuracoes.html" class="menu-item">
+            <i class="fas fa-cog"></i>
+            <span>Configurações</span>
+        </a>
+    </div>
+
+    <div class="main-content">
+        <div class="stats-container">
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="fas fa-dollar-sign"></i>
+                </div>
+                <div>
+                    <div class="stat-value">R$ 15.750</div>
+                    <div class="stat-label">Faturamento Total</div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                </div>
+                <div>
+                    <div class="stat-value">320</div>
+                    <div class="stat-label">Vendas Realizadas</div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <div>
+                    <div class="stat-value">85</div>
+                    <div class="stat-label">Novos Clientes</div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <div>
+                    <div class="stat-value">12%</div>
+                    <div class="stat-label">Crescimento</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="charts-container">
+            <div class="chart-card">
+                <div class="chart-title">Vendas por Categoria</div>
+                <canvas id="categorySalesChart"></canvas>
+            </div>
+            <div class="chart-card">
+                <div class="chart-title">Vendas Mensais</div>
+                <canvas id="monthlySalesChart"></canvas>
+            </div>
+        </div>
+
+        <div class="tables-container">
+            <div class="table-card">
+                <div class="table-header">
+                    <div class="chart-title">Últimas Transações</div>
+                    <button class="view-all">Ver Tudo</button>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Cliente</th>
+                            <th>Valor</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="customer">
+                                <div class="customer-avatar"></div>
+                                <span>João Silva</span>
+                            </td>
+                            <td>R$ 250,00</td>
+                            <td><span class="status approved">Aprovado</span></td>
+                        </tr>
+                        <tr>
+                            <td class="customer">
+                                <div class="customer-avatar"></div>
+                                <span>Maria Oliveira</span>
+                            </td>
+                            <td>R$ 450,00</td>
+                            <td><span class="status pending">Pendente</span></td>
+                        </tr>
+                        <tr>
+                            <td class="customer">
+                                <div class="customer-avatar"></div>
+                                <span>Carlos Pereira</span>
+                            </td>
+                            <td>R$ 120,00</td>
+                            <td><span class="status rejected">Rejeitado</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="table-card">
+                <div class="table-header">
+                    <div class="chart-title">Top Produtos</div>
+                    <button class="view-all">Ver Tudo</button>
+                </div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Produto</th>
+                            <th>Vendas</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Placa de Vídeo RTX 4090</td>
+                            <td>50</td>
+                        </tr>
+                        <tr>
+                            <td>Processador Ryzen 9 7950X</td>
+                            <td>35</td>
+                        </tr>
+                        <tr>
+                            <td>SSD NVMe 2TB</td>
+                            <td>80</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>

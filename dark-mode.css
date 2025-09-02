@@ -1,0 +1,27 @@
+body.dark-mode {
+            background-color: #1a1a1a !important;
+            color: #fff !important;
+        }
+
+        body.dark-mode .chart-card {
+            background-color: #2a2a2a !important;
+            color: #fff !important;
+        }
+
+        body.dark-mode .chart-title {
+            color: #fff !important;
+        }
+
+        body.dark-mode .table-card {
+            background-color: #2a2a2a !important;
+            color: #fff !important;
+        }
+
+        body.dark-mode th,
+        body.dark-mode td {
+            border-bottom: 1px solid #444 !important;
+        }
+
+        body.dark-mode th {
+            color: #aaa !important;
+        }

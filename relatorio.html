@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard de Vendas de Hardware</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./dark-mode.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="sidebar">
+        <a href="index.html" class="menu-item">
+            <i class="fas fa-home"></i>
+            <span>Dashboard</span>
+        </a>
+        <a href="relatorio.html" class="menu-item active">
+            <i class="fas fa-chart-bar"></i>
+            <span>Relatórios</span>
+        </a>
+        <a href="cliente.html" class="menu-item">
+            <i class="fas fa-users"></i>
+            <span>Clientes</span>
+        </a>
+        <a href="produtos.html" class="menu-item">
+            <i class="fas fa-box-open"></i>
+            <span>Produtos</span>
+        </a>
+        <a href="configuracoes.html" class="menu-item">
+            <i class="fas fa-cog"></i>
+            <span>Configurações</span>
+        </a>
+    </div>
+
+    <div class="main-content">
+        <div class="table-card">
+            <div class="table-header">
+                <div class="chart-title">Gerar Relatório</div>
+            </div>
+            <form>
+                <div class="form-group">
+                    <label for="report-type">Tipo de Relatório</label>
+                    <select id="report-type" name="report-type">
+                        <option value="vendas">Vendas</option>
+                        <option value="clientes">Clientes</option>
+                        <option value="produtos">Produtos</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="start-date">Data de Início</label>
+                    <input type="date" id="start-date" name="start-date">
+                </div>
+                <div class="form-group">
+                    <label for="end-date">Data de Fim</label>
+                    <input type="date" id="end-date" name="end-date">
+                </div>
+                <button type="submit" class="view-all">Gerar</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
